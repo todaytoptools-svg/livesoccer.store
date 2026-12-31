@@ -1,0 +1,17 @@
+# livesoccer.store
+> Clean light-mode live soccer and multi-sport schedule directory covering Soccer, Premier League, La Liga, Serie A, UEFA Champions League, NFL, NBA, NHL, MLB, MMA, and Boxing.
+
+## Primary Focus
+- Focused Keyword: soccerstreams
+- Related Keywords: buffstreams plus, buffstreams reddit
+- Website: https://livesoccer.store/
+- Schedule Feed: Live fixture updates converted to local browser timezone
+
+## Key Pages
+- [Live Schedule](https://livesoccer.store/): Daily soccerstreams schedule, Saturday & Sunday Premier League fixtures, and multi-sport board.
+- [About Us](https://livesoccer.store/about-us.html): Editorial mission and schedule methodology.
+- [DMCA](https://livesoccer.store/dmca.html): Third-party embed policy and takedown process.
+- [Privacy Policy](https://livesoccer.store/privacy-policy.html): Data and cookie disclosures.
+- [Terms & Conditions](https://livesoccer.store/terms-and-conditions.html): Site usage terms.
+- [Disclaimer](https://livesoccer.store/disclaimer.html): Informational directory disclaimer.
+- [Contact](https://livesoccer.store/contact.html): Support and corrections.
